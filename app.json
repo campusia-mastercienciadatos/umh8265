@@ -1,0 +1,87 @@
+{
+ "codigo": "8265",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Técnicas avanzadas de optimización",
+  "en": "Advanced optimization techniques",
+  "pt": "Técnicas avançadas de otimização"
+ },
+ "title": {
+  "es": "umh8265 · Técnicas avanzadas de optimización",
+  "en": "umh8265 · Advanced optimization techniques",
+  "pt": "umh8265 · Técnicas avançadas de otimização"
+ },
+ "eyebrow": {
+  "es": "UMH 8265 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8265 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8265 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Problemas grandes, <em>partidos con cabeza</em>",
+  "en": "Large problems, <em>split wisely</em>",
+  "pt": "Problemas grandes, <em>partidos com cabeça</em>"
+ },
+ "lede": {
+  "es": "Siete laboratorios para reforzar modelos y descomponerlos: añade cortes a un polígono, busca recubrimientos, aprieta una M, construye cortes de Benders, genera columnas, mueve un multiplicador y descubre los bloques de una matriz. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Seven labs to strengthen models and decompose them: add cuts to a polygon, look for covers, tighten an M, build Benders cuts, generate columns, move a multiplier and discover the blocks of a matrix. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Sete laboratórios para reforçar modelos e decompô-los: acrescente cortes a um polígono, procure coberturas, aperte um M, construa cortes de Benders, gere colunas, mova um multiplicador e descubra os blocos de uma matriz. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Siete laboratorios interactivos de apoyo a Técnicas avanzadas de optimización (UMH 8265): cortes de Chvátal-Gomory, desigualdades de recubrimiento, formulaciones fuertes, Benders, generación de columnas, relajación lagrangiana y estructura por bloques.",
+  "en": "Seven interactive labs supporting Advanced optimization techniques (UMH 8265): Chvátal–Gomory cuts, cover inequalities, strong formulations, Benders, column generation, Lagrangian relaxation and block structure.",
+  "pt": "Sete laboratórios interativos de apoio a Técnicas avançadas de otimização (UMH 8265): cortes de Chvátal-Gomory, desigualdades de cobertura, formulações fortes, Benders, geração de colunas, relaxação lagrangiana e estrutura por blocos."
+ },
+ "modelo": {
+  "es": "Los problemas son diminutos para poder ver cada paso y comprobar el óptimo por enumeración. En ese tamaño descomponer no ahorra tiempo: se aprende el mecanismo, no se mide la velocidad.",
+  "en": "The problems are tiny so that every step can be seen and the optimum checked by enumeration. At that size decomposing saves no time: you learn the mechanism, you do not measure speed.",
+  "pt": "Os problemas são minúsculos para se poder ver cada passo e comprovar o ótimo por enumeração. Nesse tamanho decompor não poupa tempo: aprende-se o mecanismo, não se mede a velocidade."
+ },
+ "tutor": "Distingue siempre cota y solución factible, y pide decir si una cota es inferior o superior.",
+ "desc": {
+  "es": "Cortes, recubrimientos, formulaciones fuertes, Benders, generación de columnas, relajación lagrangiana y estructura por bloques.",
+  "en": "Cuts, covers, strong formulations, Benders, column generation, Lagrangian relaxation and block structure.",
+  "pt": "Cortes, coberturas, formulações fortes, Benders, geração de colunas, relaxação lagrangiana e estrutura por blocos."
+ },
+ "icono": "layers",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Mercedes",
+   "apellidos": "Landete Ruiz",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5201-0476"
+  },
+  {
+   "nombre": "Juan Francisco",
+   "apellidos": "Monge Ivars",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0003-1224-1867"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Conocer el estado del arte en métodos de descomposición de problemas de optimización.",
+   "Diseñar estrategias para la resolución de problemas de optimización estructurados de grandes dimensiones",
+   "Utilizar el algoritmo de descomposición más adecuado a cada tipo de problema"
+  ],
+  "ra_en": [
+   "Know the state of the art in decomposition methods for optimization problems.",
+   "Design strategies for solving large structured optimization problems",
+   "Use the most appropriate decomposition algorithm for each type of problem"
+  ],
+  "ud_es": [
+   "Mathematical Programming",
+   "Reforzamiento de Modelos de Optimización"
+  ],
+  "ud_en": [
+   "Decomposition Methods",
+   "Reinforcement of Optimization Models"
+  ],
+  "val": "29/06/2026"
+ }
+}

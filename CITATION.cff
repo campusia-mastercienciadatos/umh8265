@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8265: interactive labs for Advanced optimization techniques (UMH Master's Degree in Computational Statistics and Data Science for Decision Making)"
+version: "1.0.0"
+doi: "10.5281/zenodo.25769728"
+license: MIT
+url: "https://campusia-mastercienciadatos.github.io/umh8265/"
+repository-code: "https://github.com/campusia-mastercienciadatos/umh8265"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Landete Ruiz"
+    given-names: "Mercedes"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5201-0476"
+  - family-names: "Monge Ivars"
+    given-names: "Juan Francisco"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0003-1224-1867"
+keywords:
+  - integer programming
+  - cutting planes
+  - Benders decomposition
+  - column generation
+  - Lagrangian relaxation
+  - strong formulations
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
